@@ -139,7 +139,7 @@ An update keeps `references/project.md`. Template: [project.example.md](skills/p
 
 ## What is verified
 
-Everything below runs from a checkout (`cd sandbox && npm install` once; the CLI installs its own dependencies on first use):
+Everything below runs from a checkout after `npm install` (and `npm install` in `sandbox/` for the calibration):
 
 | Command | What it proves |
 |---|---|

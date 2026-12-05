@@ -34,6 +34,7 @@
 	},
 	"scripts": {
 		"pixel-perfect": "node skills/pixel-perfect/cli/bin/pp.mjs",
+		"pretest": "node scripts/prepare-tests.mjs",
 		"test": "node --test test/*.test.mjs",
 		"sandbox": "npm --prefix sandbox run dev",
 		"calibrate": "cd sandbox && node ../evals/run-mutations.mjs",
