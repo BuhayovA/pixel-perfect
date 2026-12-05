@@ -1,0 +1,21 @@
+/* Design tokens of the fake UI kit. Light values on :root, dark values on .dark. */
+:root,
+.light {
+	--text-primary: #292f35;
+	--text-secondary: #5b6275;
+	--surface-primary: #ffffff;
+	--border-default: #e3e6ec;
+	--color-gray-500: #6b7280;
+	--color-gray-900: #111827;
+}
+
+.dark {
+	--text-primary: #f5f6f8;
+	--text-secondary: #a1a7b5;
+	--surface-primary: #111418;
+	--border-default: #2a2f37;
+}
+
+.acme-button {
+	color: var(--text-primary);
+}
