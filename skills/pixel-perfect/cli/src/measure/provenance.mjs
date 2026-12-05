@@ -217,17 +217,38 @@ export const collectProvenanceInPage = ({ targets, inherited }) => {
 		perRule.set(entry, result);
 		return result;
 	};
+	/**
+	 * The logical twin of a physical property (padding-left -> padding-inline-start). Tailwind 4 writes px-4 as
+	 * padding-inline, which a style rule only reports under the logical name. Horizontal writing is assumed.
+	 */
+	const logicalName = (property, rtl) => {
+		const side = { top: "block-start", bottom: "block-end", left: rtl ? "inline-end" : "inline-start", right: rtl ? "inline-start" : "inline-end" };
+		const box = /^(padding|margin)-(top|right|bottom|left)$/.exec(property);
+		if (box) return `${box[1]}-${side[box[2]]}`;
+		const border = /^border-(top|right|bottom|left)-(width|color|style)$/.exec(property);
+		if (border) return `border-${side[border[1]]}-${border[2]}`;
+		const size = /^(min-|max-)?(width|height)$/.exec(property);
+		if (size) return `${size[1] ?? ""}${size[2] === "width" ? "inline" : "block"}-size`;
+		return null;
+	};
 	/** The winning declaration of `property` on `el` itself (not inherited), or null. */
 	const declaredOn = (el, property) => {
-		const inline = el.style?.getPropertyValue(property);
-		const inlineImportant = el.style?.getPropertyPriority(property) === "important";
+		const logical = logicalName(property, getComputedStyle(el).direction === "rtl");
+		const read = (style) => {
+			const name = style.getPropertyValue(property) ? property : logical && style.getPropertyValue(logical) ? logical : null;
+			return name ? { value: style.getPropertyValue(name), important: style.getPropertyPriority(name) === "important" } : null;
+		};
+		const inlineDeclared = el.style ? read(el.style) : null;
+		const inline = inlineDeclared?.value;
+		const inlineImportant = Boolean(inlineDeclared?.important);
 		let best = null;
 		for (const entry of rules) {
-			const value = entry.rule.style.getPropertyValue(property);
-			if (!value) continue;
+			const declared = read(entry.rule.style);
+			if (!declared) continue;
+			const value = declared.value;
 			const match = matchOf(entry, el);
 			if (!match) continue;
-			const important = entry.rule.style.getPropertyPriority(property) === "important";
+			const important = declared.important;
 			const candidate = { value, important, layer: layerRank(entry.layer), specificity: match.specificity, order: entry.order, selector: match.selector, sheet: sheetName(entry.sheet) };
 			// Important declarations win; for them an earlier layer beats a later one, for normal ones the later layer wins.
 			const beats = (a, b) => {

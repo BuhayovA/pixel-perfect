@@ -2,6 +2,10 @@
 
 An agent skill with its own CLI that makes a coding agent (Claude Code, Kiro, Cursor and others that read `SKILL.md`) build a page from a Figma frame, or fix an existing page, and **prove** the result by measurement instead of by looking at a screenshot.
 
+![pixel-perfect: a check finds three small mistakes, the agent fixes them, the check passes; a difference that edits do not reach ends in STOP](docs/demo.gif)
+
+*One minute, real output of the CLI on its calibration page ([MP4](docs/demo.mp4)): three small mistakes, two rounds of fixes, PASS; then a difference that edits do not reach, and the check ends the loop itself.*
+
 A screenshot reaches a model downscaled, so a 2px padding error, a wrong line-height or a slightly different gray is invisible to it. The CLI reads the frame through the Figma REST API, opens the real page in Chromium, measures every linked element and prints what differs:
 
 ```
@@ -168,7 +172,8 @@ skills/pixel-perfect/      the skill: SKILL.md, references/, cli/ (the CLI), ass
 .claude-plugin/, hooks/    Claude Code plugin manifest and Stop hook
 test/                      unit tests
 sandbox/                   calibration app and seeded defects
-evals/                     calibration runner
+evals/                     calibration runners
+docs/                      the demo recording
 ```
 
 ## License
