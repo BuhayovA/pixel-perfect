@@ -1,0 +1,19 @@
+node_modules/
+.next/
+.env
+next-env.d.ts
+runs/
+
+# Check results are local, except the reference frame's spec and Figma render: with them the calibration runs
+# without a Figma token.
+.pixel-perfect/*
+!.pixel-perfect/landing/
+.pixel-perfect/landing/*
+!.pixel-perfect/landing/spec.json
+!.pixel-perfect/landing/reference.png
+
+# Frames of designs that are not public: their components, assets and seeded defects stay local.
+private-frames/
+public/figma/*
+!public/figma/landing/
+*.private.json

@@ -1,0 +1,11 @@
+{
+	"name": "pp-fixture-tw3",
+	"private": true,
+	"description": "Tailwind 3 project with a UI kit preset, for test/tokens*.test.mjs. Install once: npm ci (in this folder).",
+	"dependencies": {
+		"@acme/uikit": "file:vendor/acme-uikit",
+		"jiti": "1.21.7",
+		"postcss": "8.5.6",
+		"tailwindcss": "3.4.19"
+	}
+}

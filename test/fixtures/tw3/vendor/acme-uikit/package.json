@@ -1,0 +1,17 @@
+{
+	"name": "@acme/uikit",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": {
+			"types": "./dist/types/index.d.ts",
+			"default": "./dist/index.js"
+		},
+		"./tailwind.preset": {
+			"types": "./tailwind.preset.d.ts",
+			"default": "./tailwind.preset.js"
+		},
+		"./index.css": "./dist/index.css"
+	}
+}

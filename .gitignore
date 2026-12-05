@@ -1,0 +1,16 @@
+# Dependencies and OS files
+node_modules/
+.DS_Store
+
+# Secrets: a Figma token for local runs lives in .env
+.env
+.env.*
+!.env.example
+
+# Not part of the public kit: internal notes, project profiles, builds, agent run transcripts
+private/
+dist/
+scratch/
+
+# Results of the kit's own commands in this folder (the sandbox keeps its own rules)
+/.pixel-perfect/

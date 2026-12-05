@@ -1,0 +1,15 @@
+{
+	"version": "v1",
+	"hooks": [
+		{
+			"name": "pixel-perfect: do not finish on a failing check",
+			"description": "Off by default; each developer turns it on (set enabled to true or use the Kiro hooks panel). At the end of an agent turn in a conversation that ran pixel-perfect: if a checked frame is not finished, sends the agent back to it. The CLI limits this itself: a stopped frame (round limit, no progress) and two reminders without a new check both end it. Other conversations only pay one short reply.",
+			"trigger": "Stop",
+			"enabled": false,
+			"action": {
+				"type": "agent",
+				"prompt": "First: if you did not run `pixel-perfect spec` or `pixel-perfect check` earlier in this conversation, this hook is not about you: reply with one short sentence and stop, without reading files or running commands. Otherwise run `pixel-perfect hook stop` in the workspace root; give pixel-perfect commands a timeout of at least 180000 ms. If it exits 0, reply with one short sentence (pass on what it printed, if anything) and stop without changing files. Lines that say a frame stopped, needs a signed-in session, could not be checked or is still not done after reminders all mean: tell the user exactly that and wait; do not run check again and do not call the frame finished. If the command is not found and nothing in this conversation was about a Figma frame, treat it the same way; if you did work on a Figma frame, install the project's packages and run it again. If it exits 1, the task is not finished: do what each printed line says (fix the root causes of the named report.md and run `pixel-perfect check <frame>` again, or run `pixel-perfect finish <frame>`). When check prints STOP (exit 3), stop editing and hand off as the output says. Never loosen tolerances, edit spec files or .pixel-perfect/, pass --more-rounds on your own, or start the dev server with a normal shell call."
+			}
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"description": "At the end of a turn: if a frame that was checked in this project is not finished, sends the agent back to it. Silent in projects without pixel-perfect work; the CLI ends it by itself after a STOP or two reminders without a new check.",
+	"hooks": {
+		"Stop": [
+			{
+				"hooks": [
+					{
+						"type": "command",
+						"command": "node \"${CLAUDE_PLUGIN_ROOT}/skills/pixel-perfect/cli/bin/pp.mjs\" hook stop --claude",
+						"timeout": 30
+					}
+				]
+			}
+		]
+	}
+}

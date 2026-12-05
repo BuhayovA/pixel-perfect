@@ -1,0 +1,461 @@
+[
+	{
+		"id": "L01",
+		"frame": "landing",
+		"defect": "Hero padding-top 96 → 98",
+		"css": "[data-figma-id='3:17']{padding-top:98px!important}",
+		"expect": [
+			[
+				"3:18",
+				"position"
+			],
+			[
+				"3:17",
+				"padding-top"
+			],
+			[
+				"3:17",
+				"position"
+			],
+			[
+				"3:2",
+				"size"
+			]
+		]
+	},
+	{
+		"id": "L02",
+		"frame": "landing",
+		"defect": "Nav padding-left 80 → 84",
+		"css": "[data-figma-id='3:3']{padding-left:84px!important}",
+		"expect": [
+			[
+				"3:4",
+				"position"
+			],
+			[
+				"3:3",
+				"padding-left"
+			]
+		]
+	},
+	{
+		"id": "L03",
+		"frame": "landing",
+		"defect": "Hero gap 24 → 28",
+		"css": "[data-figma-id='3:17']{gap:28px!important}",
+		"expect": [
+			[
+				"3:21",
+				"position"
+			],
+			[
+				"3:17",
+				"gap"
+			]
+		]
+	},
+	{
+		"id": "L04",
+		"frame": "landing",
+		"defect": "Title line-height 72px → normal",
+		"css": "[data-figma-id='3:21']{line-height:normal!important}",
+		"expect": [
+			[
+				"3:21",
+				"line-height"
+			]
+		]
+	},
+	{
+		"id": "L05",
+		"frame": "landing",
+		"defect": "Title letter-spacing -2% → 0",
+		"css": "[data-figma-id='3:21']{letter-spacing:0!important}",
+		"expect": [
+			[
+				"3:21",
+				"letter-spacing"
+			]
+		]
+	},
+	{
+		"id": "L06",
+		"frame": "landing",
+		"defect": "Title font-size 64 → 62",
+		"css": "[data-figma-id='3:21']{font-size:62px!important}",
+		"expect": [
+			[
+				"3:21",
+				"font-size"
+			]
+		]
+	},
+	{
+		"id": "L07",
+		"frame": "landing",
+		"defect": "Subtitle color #5B6275 → #6B7385",
+		"css": "[data-figma-id='3:22']{color:#6B7385!important}",
+		"expect": [
+			[
+				"3:22",
+				"color"
+			]
+		]
+	},
+	{
+		"id": "L08",
+		"frame": "landing",
+		"defect": "Badge border color #C7CBFF → #A5B4FC",
+		"css": "[data-figma-id='3:18']{border-color:#A5B4FC!important}",
+		"expect": [
+			[
+				"3:18",
+				"stroke"
+			]
+		]
+	},
+	{
+		"id": "L09",
+		"frame": "landing",
+		"defect": "CTA radius 12 → 8",
+		"css": "[data-figma-id='3:24']{border-radius:8px!important}",
+		"expect": [
+			[
+				"3:24",
+				"border-"
+			]
+		]
+	},
+	{
+		"id": "L10",
+		"frame": "landing",
+		"defect": "Feature card radius 16 → 12",
+		"css": "[data-figma-id='3:41']{border-radius:12px!important}",
+		"expect": [
+			[
+				"3:41",
+				"border-"
+			]
+		]
+	},
+	{
+		"id": "L11",
+		"frame": "landing",
+		"defect": "Icon box shadow removed",
+		"css": "[data-figma-id='3:42']{box-shadow:none!important}",
+		"expect": [
+			[
+				"3:42",
+				"box-shadow"
+			]
+		]
+	},
+	{
+		"id": "L12",
+		"frame": "landing",
+		"defect": "Icon box shadow blur 2 → 4",
+		"css": "[data-figma-id='3:42']{box-shadow:0 1px 4px 0 rgba(15,18,34,.08)!important}",
+		"expect": [
+			[
+				"3:42",
+				"box-shadow"
+			]
+		]
+	},
+	{
+		"id": "L13",
+		"frame": "landing",
+		"defect": "Stats gap 48 → 40",
+		"css": "[data-figma-id='3:30']{gap:40px!important}",
+		"expect": [
+			[
+				"3:34",
+				"position"
+			],
+			[
+				"3:30",
+				"gap"
+			]
+		]
+	},
+	{
+		"id": "L14",
+		"frame": "landing",
+		"defect": "Nav link weight 500 → 400",
+		"css": "[data-figma-id='3:8']{font-weight:400!important}",
+		"expect": [
+			[
+				"3:8",
+				"font-weight"
+			]
+		]
+	},
+	{
+		"id": "L15",
+		"frame": "landing",
+		"defect": "Title font family → Arial",
+		"css": "[data-figma-id='3:21']{font-family:Arial!important}",
+		"expect": [
+			[
+				"3:21",
+				"font-family"
+			]
+		]
+	},
+	{
+		"id": "L16",
+		"frame": "landing",
+		"defect": "CTA padding 24 → 20 horizontal",
+		"css": "[data-figma-id='3:24']{padding-left:20px!important;padding-right:20px!important}",
+		"expect": [
+			[
+				"3:24",
+				"size"
+			],
+			[
+				"3:24",
+				"padding-left"
+			]
+		]
+	},
+	{
+		"id": "L17",
+		"frame": "landing",
+		"defect": "Feature card background #F6F7F9 → #EEF0F3",
+		"css": "[data-figma-id='3:41']{background-color:#EEF0F3!important}",
+		"expect": [
+			[
+				"3:41",
+				"background-color"
+			]
+		]
+	},
+	{
+		"id": "L18",
+		"frame": "landing",
+		"defect": "Nav bottom border removed",
+		"css": "[data-figma-id='3:3']{border-bottom-width:0!important}",
+		"expect": [
+			[
+				"3:3",
+				"stroke-bottom"
+			]
+		]
+	},
+	{
+		"id": "L19",
+		"frame": "landing",
+		"defect": "Badge dot 8 → 10",
+		"css": "[data-figma-id='3:19']{width:10px!important;height:10px!important}",
+		"expect": [
+			[
+				"3:19",
+				"size"
+			]
+		]
+	},
+	{
+		"id": "L20",
+		"frame": "landing",
+		"defect": "Stat label uppercased",
+		"css": "[data-figma-id='3:33']{text-transform:uppercase!important}",
+		"expect": [
+			[
+				"3:33",
+				"text-transform"
+			]
+		]
+	},
+	{
+		"id": "L21",
+		"frame": "landing",
+		"defect": "data-figma-id missing on secondary CTA",
+		"removeId": "3:28",
+		"expect": [
+			[
+				"3:28",
+				"data-figma-id"
+			]
+		],
+		"css": ""
+	},
+	{
+		"id": "L22",
+		"frame": "landing",
+		"defect": "CTA row gap 12 → 16",
+		"css": "[data-figma-id='3:23']{gap:16px!important}",
+		"expect": [
+			[
+				"3:28",
+				"position"
+			],
+			[
+				"3:23",
+				"gap"
+			]
+		]
+	},
+	{
+		"id": "L23",
+		"frame": "landing",
+		"defect": "Logo mark radius 8 → 6",
+		"css": "[data-figma-id='3:5']{border-radius:6px!important}",
+		"expect": [
+			[
+				"3:5",
+				"border-"
+			]
+		]
+	},
+	{
+		"id": "L24",
+		"frame": "landing",
+		"defect": "Subtitle opacity 1 → 0.9",
+		"css": "[data-figma-id='3:22']{opacity:.9!important}",
+		"expect": [
+			[
+				"3:22",
+				"opacity"
+			]
+		]
+	},
+	{
+		"id": "L25",
+		"frame": "landing",
+		"defect": "Features padding-bottom 96 → 80",
+		"css": "[data-figma-id='3:40']{padding-bottom:80px!important}",
+		"expect": [
+			[
+				"3:40",
+				"size"
+			],
+			[
+				"3:2",
+				"size"
+			],
+			[
+				"3:40",
+				"padding-bottom"
+			]
+		],
+		"note": "Visually invisible when Features has no id (white padding over white root with min-height); full mapping catches it."
+	},
+	{
+		"id": "N02",
+		"frame": "landing",
+		"defect": "Hero title width 880 → 870 (fixed width)",
+		"css": "[data-figma-id='3:21']{width:870px!important}",
+		"expect": [
+			[
+				"3:21",
+				"size"
+			]
+		],
+		"note": "Audit finding 3: fixed text kept the 2% auto-width allowance (17px here)."
+	},
+	{
+		"id": "N03",
+		"frame": "landing",
+		"defect": "Feature text max-width 354.67 → 349 (fill width)",
+		"css": "[data-figma-id='3:60']{max-width:349px!important}",
+		"expect": [
+			[
+				"3:60",
+				"size"
+			]
+		],
+		"note": "Audit finding 3: fill text kept the 2% auto-width allowance (7px here)."
+	},
+	{
+		"id": "N04",
+		"frame": "landing",
+		"defect": "Stat value weight 500 → 600 (Space Grotesk loads 400, 500, 700 only)",
+		"css": "[data-figma-id='3:32']{font-weight:600!important}",
+		"expect": [
+			[
+				"3:32",
+				"font-loading"
+			]
+		],
+		"note": "Audit finding 6: document.fonts.check() was true without a matching face. font-weight fails too, the expectation names font-loading to prove the face check."
+	},
+	{
+		"id": "N06",
+		"frame": "landing",
+		"defect": "Feature title italic",
+		"css": "[data-figma-id='3:46']{font-style:italic!important}",
+		"expect": [
+			[
+				"3:46",
+				"font-style"
+			]
+		],
+		"note": "Audit finding 15: font-style was neither collected nor compared."
+	},
+	{
+		"id": "N07",
+		"frame": "landing",
+		"defect": "Features padding-bottom 96 → 88 (nothing moves, section 8px shorter)",
+		"css": "[data-figma-id='3:40']{padding-bottom:88px!important}",
+		"expect": [
+			[
+				"3:40",
+				"padding-bottom"
+			]
+		],
+		"note": "Audit finding 20: the padding finding stayed info while only the size failed. Same cause as L25, but L25 also names the size."
+	},
+	{
+		"id": "N08",
+		"frame": "landing",
+		"defect": "Logo mark radius 8px → 8% (2.24px)",
+		"css": "[data-figma-id='3:5']{border-radius:8%!important}",
+		"expect": [
+			[
+				"3:5",
+				"border-"
+			]
+		],
+		"note": "Audit finding 24: a percent radius was read as pixels, so 8% passed as 8px."
+	},
+	{
+		"id": "N09",
+		"frame": "landing",
+		"defect": "Feature title gets text-shadow",
+		"css": "[data-figma-id='3:46']{text-shadow:0 1px 2px rgba(0,0,0,.4)!important}",
+		"expect": [
+			[
+				"3:46",
+				"text-shadow"
+			]
+		],
+		"note": "Audit finding 35: an extra text shadow was reported as box-shadow with a spread value."
+	},
+	{
+		"id": "H01",
+		"frame": "landing",
+		"defect": "Stray margin-left 16px on the primary CTA button (the hugging row around it grows too)",
+		"css": "[data-figma-id='3:24']{margin-left:16px!important}",
+		"expect": [
+			[
+				"3:24",
+				"position"
+			]
+		],
+		"note": "The report must name the margin as the cause; the row's size follows from it."
+	},
+	{
+		"id": "H02",
+		"frame": "landing",
+		"defect": "A cookie bar fixed over the page that the design does not have",
+		"css": "body::after{content:'We use cookies';position:fixed;left:0;bottom:0;width:100%;height:60px;background:#222;color:#fff}",
+		"expect": [
+			[
+				"3:2",
+				"pixels"
+			]
+		],
+		"note": "No numeric finding exists for it: the pixel gate has to be a root cause of its own."
+	}
+]

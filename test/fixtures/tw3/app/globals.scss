@@ -1,0 +1,25 @@
+@import "@acme/uikit/index.css";
+
+// Old palette, kept for reference. These lines must not be read:
+//    --text: #000;
+//    --page-bg: #ff0000;
+
+:root {
+	// --legacy-accent: #ff0000;
+	--brand-accent: #4f46e5; // inline comment after a value
+	--hero-image: url("https://example.com/hero.png");
+	--icon-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'/>");
+}
+
+.light {
+	--page-bg: #ffffff;
+}
+
+.dark {
+	--page-bg: #0b0d10;
+}
+
+body {
+	background: var(--page-bg) url(//cdn.example.com/noise.png);
+	/* --block-comment: #123456; */
+}

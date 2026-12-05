@@ -1,0 +1,17 @@
+{
+	"baseUrl": "http://localhost:3000",
+	"outDir": ".pixel-perfect",
+	"tokens": {
+		"css": ["tokens.css"],
+		"tailwindConfig": "tailwind.config.js"
+	},
+	"components": {
+		"Button": { "import": "@/components/ui/button", "name": "Button" }
+	},
+	"frames": {
+		"card": {
+			"figma": "https://www.figma.com/design/FIXTURE/card?node-id=1-1",
+			"route": "/card"
+		}
+	}
+}

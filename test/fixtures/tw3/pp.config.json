@@ -1,0 +1,13 @@
+{
+	"baseUrl": "http://localhost:3999",
+	"outDir": ".pixel-perfect",
+	"tokens": {
+		"css": ["@acme/uikit/index.css", "app/globals.scss"],
+		"tailwindConfig": "tailwind.config.ts"
+	},
+	"typography": {
+		"component": "AcmeTypography",
+		"prop": "variant",
+		"from": "@acme/uikit"
+	}
+}

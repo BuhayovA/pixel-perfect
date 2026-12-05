@@ -1,0 +1,360 @@
+{
+	"frame": {
+		"name": "card",
+		"id": "1:1",
+		"url": "https://www.figma.com/design/FIXTURE/card?node-id=1-1",
+		"width": 328,
+		"height": 168,
+		"fileVersion": "fixture"
+	},
+	"nodes": [
+		{
+			"id": "1:1",
+			"name": "Card",
+			"type": "FRAME",
+			"kind": "root",
+			"required": true,
+			"parentId": null,
+			"path": "Card",
+			"depth": 0,
+			"index": 0,
+			"box": {
+				"x": 0,
+				"y": 0,
+				"width": 328,
+				"height": 168
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "VERTICAL",
+				"wrap": false,
+				"gap": 12,
+				"counterGap": 12,
+				"padding": {
+					"top": 24,
+					"right": 24,
+					"bottom": 24,
+					"left": 24
+				},
+				"main": "MIN",
+				"cross": "MIN",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "FIXED",
+				"vertical": "HUG",
+				"absolute": true,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [
+				{
+					"type": "solid",
+					"color": {
+						"r": 255,
+						"g": 255,
+						"b": 255,
+						"a": 1
+					}
+				}
+			],
+			"strokes": {
+				"color": {
+					"r": 226,
+					"g": 232,
+					"b": 240,
+					"a": 1
+				},
+				"paint": "solid",
+				"align": "INSIDE",
+				"weights": {
+					"top": 1,
+					"right": 1,
+					"bottom": 1,
+					"left": 1
+				},
+				"dashed": false
+			},
+			"radius": [
+				12,
+				12,
+				12,
+				12
+			],
+			"effects": [],
+			"text": null,
+			"clips": false,
+			"styleNames": [],
+			"variables": false
+		},
+		{
+			"id": "1:2",
+			"name": "Title",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "1:1",
+			"path": "Card / Title",
+			"depth": 1,
+			"index": 0,
+			"box": {
+				"x": 24,
+				"y": 24,
+				"width": 280,
+				"height": 20
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "FILL",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Billing plan",
+				"family": "Inter",
+				"weight": 600,
+				"style": "",
+				"italic": false,
+				"size": 14,
+				"lineHeight": 20,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 2,
+					"g": 8,
+					"b": 23,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": false
+		},
+		{
+			"id": "1:3",
+			"name": "Description",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "1:1",
+			"path": "Card / Description",
+			"depth": 1,
+			"index": 1,
+			"box": {
+				"x": 24,
+				"y": 56,
+				"width": 280,
+				"height": 22
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "FILL",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Pick a plan that fits your team.",
+				"family": "Inter",
+				"weight": 400,
+				"style": "",
+				"italic": false,
+				"size": 15,
+				"lineHeight": 22,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 59,
+					"g": 130,
+					"b": 246,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": false
+		},
+		{
+			"id": "1:4",
+			"name": "Button",
+			"type": "INSTANCE",
+			"kind": "box",
+			"required": true,
+			"parentId": "1:1",
+			"path": "Card / Button",
+			"depth": 1,
+			"index": 2,
+			"box": {
+				"x": 24,
+				"y": 90,
+				"width": 96,
+				"height": 40
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "HORIZONTAL",
+				"wrap": false,
+				"gap": 0,
+				"counterGap": 0,
+				"padding": {
+					"top": 10,
+					"right": 16,
+					"bottom": 10,
+					"left": 16
+				},
+				"main": "CENTER",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [
+				{
+					"type": "solid",
+					"color": {
+						"r": 15,
+						"g": 23,
+						"b": 41,
+						"a": 1
+					}
+				}
+			],
+			"strokes": null,
+			"radius": [
+				8,
+				8,
+				8,
+				8
+			],
+			"effects": [],
+			"text": null,
+			"clips": false,
+			"styleNames": [],
+			"variables": false
+		},
+		{
+			"id": "1:5",
+			"name": "Label",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "1:4",
+			"path": "Card / Button / Label",
+			"depth": 2,
+			"index": 0,
+			"box": {
+				"x": 40,
+				"y": 100,
+				"width": 56,
+				"height": 20
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Upgrade",
+				"family": "Inter",
+				"weight": 500,
+				"style": "",
+				"italic": false,
+				"size": 14,
+				"lineHeight": 20,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 248,
+					"g": 250,
+					"b": 252,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": false
+		}
+	]
+}

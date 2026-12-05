@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+	:root {
+		/* shadcn: HSL channels without the hsl() wrapper */
+		--background: 0 0% 100%;
+		--foreground: 222.2 84% 4.9%;
+		--primary: 222 47% 11%;
+		--primary-foreground: 210 40% 98%;
+		--border: 214.3 31.8% 91.4%;
+		/* RGB channels for rgb(var(--brand) / <alpha-value>) */
+		--brand: 59 130 246;
+		/* hue with the deg unit */
+		--accent-hue: 222deg 47% 11%;
+		--radius: 0.5rem;
+	}
+
+	/* The first declaration wins, so the dark values never replace :root. */
+	.dark {
+		--background: 222.2 84% 4.9%;
+		--primary: 210 40% 98%;
+	}
+}

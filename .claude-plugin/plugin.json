@@ -1,0 +1,31 @@
+{
+	"name": "pixel-perfect",
+	"version": "0.4.0",
+	"description": "Build or check UI against a Figma frame by measuring the rendered page (DOM boxes, computed styles, pixel diff) instead of judging screenshots.",
+	"author": {
+		"name": "BuhayovA",
+		"url": "https://github.com/BuhayovA"
+	},
+	"homepage": "https://github.com/BuhayovA/pixel-perfect",
+	"repository": "https://github.com/BuhayovA/pixel-perfect",
+	"license": "MIT",
+	"keywords": [
+		"figma",
+		"design-to-code",
+		"pixel-perfect",
+		"visual-regression",
+		"playwright",
+		"tailwind"
+	],
+	"network": {
+		"hosts": [
+			"api.figma.com",
+			"figma-alpha-api.s3.us-west-2.amazonaws.com",
+			"s3-alpha-sig.figma.com",
+			"registry.npmjs.org",
+			"cdn.playwright.dev",
+			"playwright.download.prss.microsoft.com",
+			"localhost"
+		]
+	}
+}

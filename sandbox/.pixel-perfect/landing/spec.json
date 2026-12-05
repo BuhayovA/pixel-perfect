@@ -1,0 +1,3393 @@
+{
+	"schema": 1,
+	"frame": {
+		"name": "Landing / 1440",
+		"id": "3:2",
+		"fileKey": "EXAMPLEFILEKEY",
+		"url": "https://www.figma.com/design/EXAMPLEFILEKEY/pixel-perfect-test-bed?node-id=3-2",
+		"fileName": "Pixel Perfect Test Bed",
+		"fileVersion": "2417516248284070613",
+		"width": 1440,
+		"height": 1057,
+		"fetchedAt": "2026-11-04T11:38:42.515Z",
+		"nodesHash": "6b91223df95ac4fa",
+		"referenceHash": "bfb48fc7610d7828",
+		"referenceScale": 1,
+		"referenceSource": "figma"
+	},
+	"nodes": [
+		{
+			"id": "3:2",
+			"name": "Landing / 1440",
+			"type": "FRAME",
+			"kind": "root",
+			"required": true,
+			"parentId": null,
+			"path": "Landing / 1440",
+			"depth": 0,
+			"index": 0,
+			"box": {
+				"x": 0,
+				"y": 0,
+				"width": 1440,
+				"height": 1057
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "VERTICAL",
+				"wrap": false,
+				"gap": 0,
+				"counterGap": 0,
+				"padding": {
+					"top": 0,
+					"right": 0,
+					"bottom": 0,
+					"left": 0
+				},
+				"main": "MIN",
+				"cross": "MIN",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "FIXED",
+				"vertical": "HUG",
+				"absolute": true,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [
+				{
+					"type": "solid",
+					"color": {
+						"r": 255,
+						"g": 255,
+						"b": 255,
+						"a": 1
+					}
+				}
+			],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:3",
+			"name": "Nav",
+			"type": "FRAME",
+			"kind": "box",
+			"required": true,
+			"parentId": "3:2",
+			"path": "Landing / 1440 / Nav",
+			"depth": 1,
+			"index": 0,
+			"box": {
+				"x": 0,
+				"y": 0,
+				"width": 1440,
+				"height": 81
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "HORIZONTAL",
+				"wrap": false,
+				"gap": 0,
+				"counterGap": 0,
+				"padding": {
+					"top": 20,
+					"right": 80,
+					"bottom": 20,
+					"left": 80
+				},
+				"main": "SPACE_BETWEEN",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "FILL",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": {
+				"color": {
+					"r": 227,
+					"g": 230,
+					"b": 236,
+					"a": 1
+				},
+				"paint": "solid",
+				"align": "INSIDE",
+				"weights": {
+					"top": 0,
+					"right": 0,
+					"bottom": 1,
+					"left": 0
+				},
+				"dashed": false
+			},
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:4",
+			"name": "Logo",
+			"type": "FRAME",
+			"kind": "layout",
+			"required": false,
+			"parentId": "3:3",
+			"path": "Landing / 1440 / Nav / Logo",
+			"depth": 2,
+			"index": 0,
+			"box": {
+				"x": 80,
+				"y": 26,
+				"width": 103,
+				"height": 28
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "HORIZONTAL",
+				"wrap": false,
+				"gap": 10,
+				"counterGap": 10,
+				"padding": {
+					"top": 0,
+					"right": 0,
+					"bottom": 0,
+					"left": 0
+				},
+				"main": "MIN",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:5",
+			"name": "Logo/Mark",
+			"type": "RECTANGLE",
+			"kind": "box",
+			"required": true,
+			"parentId": "3:4",
+			"path": "Landing / 1440 / Nav / Logo / Logo/Mark",
+			"depth": 3,
+			"index": 0,
+			"box": {
+				"x": 80,
+				"y": 26,
+				"width": 28,
+				"height": 28
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "FIXED",
+				"vertical": "FIXED",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [
+				{
+					"type": "solid",
+					"color": {
+						"r": 79,
+						"g": 70,
+						"b": 229,
+						"a": 1
+					}
+				}
+			],
+			"strokes": null,
+			"radius": [
+				8,
+				8,
+				8,
+				8
+			],
+			"effects": [],
+			"text": null,
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:6",
+			"name": "Logo/Word",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:4",
+			"path": "Landing / 1440 / Nav / Logo / Logo/Word",
+			"depth": 3,
+			"index": 1,
+			"box": {
+				"x": 118,
+				"y": 26,
+				"width": 65,
+				"height": 28
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Lumen",
+				"family": "Space Grotesk",
+				"weight": 700,
+				"style": "Bold",
+				"italic": false,
+				"size": 20,
+				"lineHeight": 28,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 15,
+					"g": 18,
+					"b": 34,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:7",
+			"name": "Links",
+			"type": "FRAME",
+			"kind": "layout",
+			"required": false,
+			"parentId": "3:3",
+			"path": "Landing / 1440 / Nav / Links",
+			"depth": 2,
+			"index": 1,
+			"box": {
+				"x": 511,
+				"y": 28,
+				"width": 309,
+				"height": 24
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "HORIZONTAL",
+				"wrap": false,
+				"gap": 32,
+				"counterGap": 32,
+				"padding": {
+					"top": 0,
+					"right": 0,
+					"bottom": 0,
+					"left": 0
+				},
+				"main": "MIN",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:8",
+			"name": "Link/Product",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:7",
+			"path": "Landing / 1440 / Nav / Links / Link/Product",
+			"depth": 3,
+			"index": 0,
+			"box": {
+				"x": 511,
+				"y": 28,
+				"width": 57,
+				"height": 24
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Product",
+				"family": "Inter",
+				"weight": 500,
+				"style": "Medium",
+				"italic": false,
+				"size": 15,
+				"lineHeight": 24,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 91,
+					"g": 98,
+					"b": 117,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:9",
+			"name": "Link/Pricing",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:7",
+			"path": "Landing / 1440 / Nav / Links / Link/Pricing",
+			"depth": 3,
+			"index": 1,
+			"box": {
+				"x": 600,
+				"y": 28,
+				"width": 50,
+				"height": 24
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Pricing",
+				"family": "Inter",
+				"weight": 500,
+				"style": "Medium",
+				"italic": false,
+				"size": 15,
+				"lineHeight": 24,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 91,
+					"g": 98,
+					"b": 117,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:10",
+			"name": "Link/Docs",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:7",
+			"path": "Landing / 1440 / Nav / Links / Link/Docs",
+			"depth": 3,
+			"index": 2,
+			"box": {
+				"x": 682,
+				"y": 28,
+				"width": 37,
+				"height": 24
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Docs",
+				"family": "Inter",
+				"weight": 500,
+				"style": "Medium",
+				"italic": false,
+				"size": 15,
+				"lineHeight": 24,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 91,
+					"g": 98,
+					"b": 117,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:11",
+			"name": "Link/Company",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:7",
+			"path": "Landing / 1440 / Nav / Links / Link/Company",
+			"depth": 3,
+			"index": 3,
+			"box": {
+				"x": 751,
+				"y": 28,
+				"width": 69,
+				"height": 24
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Company",
+				"family": "Inter",
+				"weight": 500,
+				"style": "Medium",
+				"italic": false,
+				"size": 15,
+				"lineHeight": 24,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 91,
+					"g": 98,
+					"b": 117,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:12",
+			"name": "Actions",
+			"type": "FRAME",
+			"kind": "layout",
+			"required": false,
+			"parentId": "3:3",
+			"path": "Landing / 1440 / Nav / Actions",
+			"depth": 2,
+			"index": 2,
+			"box": {
+				"x": 1148,
+				"y": 20,
+				"width": 212,
+				"height": 40
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "HORIZONTAL",
+				"wrap": false,
+				"gap": 12,
+				"counterGap": 12,
+				"padding": {
+					"top": 0,
+					"right": 0,
+					"bottom": 0,
+					"left": 0
+				},
+				"main": "MIN",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:13",
+			"name": "Button/Sign in",
+			"type": "FRAME",
+			"kind": "layout",
+			"required": false,
+			"parentId": "3:12",
+			"path": "Landing / 1440 / Nav / Actions / Button/Sign in",
+			"depth": 3,
+			"index": 0,
+			"box": {
+				"x": 1148,
+				"y": 20,
+				"width": 81,
+				"height": 40
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "HORIZONTAL",
+				"wrap": false,
+				"gap": 8,
+				"counterGap": 8,
+				"padding": {
+					"top": 10,
+					"right": 16,
+					"bottom": 10,
+					"left": 16
+				},
+				"main": "CENTER",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				10,
+				10,
+				10,
+				10
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:14",
+			"name": "Label",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:13",
+			"path": "Landing / 1440 / Nav / Actions / Button/Sign in / Label",
+			"depth": 4,
+			"index": 0,
+			"box": {
+				"x": 1164,
+				"y": 30,
+				"width": 49,
+				"height": 20
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Sign in",
+				"family": "Inter",
+				"weight": 500,
+				"style": "Medium",
+				"italic": false,
+				"size": 15,
+				"lineHeight": 20,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 15,
+					"g": 18,
+					"b": 34,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:15",
+			"name": "Button/Get started",
+			"type": "FRAME",
+			"kind": "box",
+			"required": true,
+			"parentId": "3:12",
+			"path": "Landing / 1440 / Nav / Actions / Button/Get started",
+			"depth": 3,
+			"index": 1,
+			"box": {
+				"x": 1241,
+				"y": 20,
+				"width": 119,
+				"height": 40
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "HORIZONTAL",
+				"wrap": false,
+				"gap": 8,
+				"counterGap": 8,
+				"padding": {
+					"top": 10,
+					"right": 18,
+					"bottom": 10,
+					"left": 18
+				},
+				"main": "CENTER",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [
+				{
+					"type": "solid",
+					"color": {
+						"r": 79,
+						"g": 70,
+						"b": 229,
+						"a": 1
+					}
+				}
+			],
+			"strokes": null,
+			"radius": [
+				10,
+				10,
+				10,
+				10
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:16",
+			"name": "Label",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:15",
+			"path": "Landing / 1440 / Nav / Actions / Button/Get started / Label",
+			"depth": 4,
+			"index": 0,
+			"box": {
+				"x": 1259,
+				"y": 30,
+				"width": 83,
+				"height": 20
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Get started",
+				"family": "Inter",
+				"weight": 600,
+				"style": "Semi Bold",
+				"italic": false,
+				"size": 15,
+				"lineHeight": 20,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 255,
+					"g": 255,
+					"b": 255,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:17",
+			"name": "Hero",
+			"type": "FRAME",
+			"kind": "layout",
+			"required": false,
+			"parentId": "3:2",
+			"path": "Landing / 1440 / Hero",
+			"depth": 1,
+			"index": 1,
+			"box": {
+				"x": 0,
+				"y": 81,
+				"width": 1440,
+				"height": 672
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "VERTICAL",
+				"wrap": false,
+				"gap": 24,
+				"counterGap": 24,
+				"padding": {
+					"top": 96,
+					"right": 80,
+					"bottom": 96,
+					"left": 80
+				},
+				"main": "MIN",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "FILL",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:18",
+			"name": "Badge",
+			"type": "FRAME",
+			"kind": "box",
+			"required": true,
+			"parentId": "3:17",
+			"path": "Landing / 1440 / Hero / Badge",
+			"depth": 2,
+			"index": 0,
+			"box": {
+				"x": 613.5,
+				"y": 177,
+				"width": 213,
+				"height": 34
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "HORIZONTAL",
+				"wrap": false,
+				"gap": 8,
+				"counterGap": 8,
+				"padding": {
+					"top": 6,
+					"right": 12,
+					"bottom": 6,
+					"left": 12
+				},
+				"main": "MIN",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [
+				{
+					"type": "solid",
+					"color": {
+						"r": 238,
+						"g": 240,
+						"b": 255,
+						"a": 1
+					}
+				}
+			],
+			"strokes": {
+				"color": {
+					"r": 199,
+					"g": 203,
+					"b": 255,
+					"a": 1
+				},
+				"paint": "solid",
+				"align": "INSIDE",
+				"weights": {
+					"top": 1,
+					"right": 1,
+					"bottom": 1,
+					"left": 1
+				},
+				"dashed": false
+			},
+			"radius": [
+				999,
+				999,
+				999,
+				999
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:19",
+			"name": "Badge/Dot",
+			"type": "ELLIPSE",
+			"kind": "box",
+			"required": true,
+			"parentId": "3:18",
+			"path": "Landing / 1440 / Hero / Badge / Badge/Dot",
+			"depth": 3,
+			"index": 0,
+			"box": {
+				"x": 626.5,
+				"y": 190,
+				"width": 8,
+				"height": 8
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "FIXED",
+				"vertical": "FIXED",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [
+				{
+					"type": "solid",
+					"color": {
+						"r": 79,
+						"g": 70,
+						"b": 229,
+						"a": 1
+					}
+				}
+			],
+			"strokes": null,
+			"radius": [
+				4,
+				4,
+				4,
+				4
+			],
+			"effects": [],
+			"text": null,
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:20",
+			"name": "Badge/Label",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:18",
+			"path": "Landing / 1440 / Hero / Badge / Badge/Label",
+			"depth": 3,
+			"index": 1,
+			"box": {
+				"x": 642.5,
+				"y": 184,
+				"width": 171,
+				"height": 20
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "New · Realtime sync is here",
+				"family": "Inter",
+				"weight": 500,
+				"style": "Medium",
+				"italic": false,
+				"size": 13,
+				"lineHeight": 20,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 79,
+					"g": 70,
+					"b": 229,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:21",
+			"name": "Hero/Title",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:17",
+			"path": "Landing / 1440 / Hero / Hero/Title",
+			"depth": 2,
+			"index": 1,
+			"box": {
+				"x": 280,
+				"y": 235,
+				"width": 880,
+				"height": 144
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "FIXED",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Ship interfaces that match the design, to the pixel",
+				"family": "Space Grotesk",
+				"weight": 700,
+				"style": "Bold",
+				"italic": false,
+				"size": 64,
+				"lineHeight": 72,
+				"lineHeightAuto": false,
+				"letterSpacing": -1.28,
+				"align": "CENTER",
+				"verticalAlign": "TOP",
+				"autoResize": "HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 15,
+					"g": 18,
+					"b": 34,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 2
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:22",
+			"name": "Hero/Subtitle",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:17",
+			"path": "Landing / 1440 / Hero / Hero/Subtitle",
+			"depth": 2,
+			"index": 2,
+			"box": {
+				"x": 400,
+				"y": 403,
+				"width": 640,
+				"height": 64
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "FIXED",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Lumen measures every margin, font and color against your Figma file, so reviews focus on product, not pixels.",
+				"family": "Inter",
+				"weight": 400,
+				"style": "Regular",
+				"italic": false,
+				"size": 20,
+				"lineHeight": 32,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "CENTER",
+				"verticalAlign": "TOP",
+				"autoResize": "HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 91,
+					"g": 98,
+					"b": 117,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 2
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:23",
+			"name": "CTA",
+			"type": "FRAME",
+			"kind": "layout",
+			"required": false,
+			"parentId": "3:17",
+			"path": "Landing / 1440 / Hero / CTA",
+			"depth": 2,
+			"index": 3,
+			"box": {
+				"x": 547,
+				"y": 491,
+				"width": 346,
+				"height": 54
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "HORIZONTAL",
+				"wrap": false,
+				"gap": 12,
+				"counterGap": 12,
+				"padding": {
+					"top": 0,
+					"right": 0,
+					"bottom": 0,
+					"left": 0
+				},
+				"main": "MIN",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:24",
+			"name": "Button/Start free trial",
+			"type": "FRAME",
+			"kind": "box",
+			"required": true,
+			"parentId": "3:23",
+			"path": "Landing / 1440 / Hero / CTA / Button/Start free trial",
+			"depth": 3,
+			"index": 0,
+			"box": {
+				"x": 547,
+				"y": 492,
+				"width": 184,
+				"height": 52
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "HORIZONTAL",
+				"wrap": false,
+				"gap": 8,
+				"counterGap": 8,
+				"padding": {
+					"top": 14,
+					"right": 24,
+					"bottom": 14,
+					"left": 24
+				},
+				"main": "CENTER",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [
+				{
+					"type": "solid",
+					"color": {
+						"r": 79,
+						"g": 70,
+						"b": 229,
+						"a": 1
+					}
+				}
+			],
+			"strokes": null,
+			"radius": [
+				12,
+				12,
+				12,
+				12
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:25",
+			"name": "Label",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:24",
+			"path": "Landing / 1440 / Hero / CTA / Button/Start free trial / Label",
+			"depth": 4,
+			"index": 0,
+			"box": {
+				"x": 571,
+				"y": 506,
+				"width": 108,
+				"height": 24
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Start free trial",
+				"family": "Inter",
+				"weight": 600,
+				"style": "Semi Bold",
+				"italic": false,
+				"size": 16,
+				"lineHeight": 24,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 255,
+					"g": 255,
+					"b": 255,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:26",
+			"name": "icon/arrow",
+			"type": "FRAME",
+			"kind": "asset",
+			"required": true,
+			"parentId": "3:24",
+			"path": "Landing / 1440 / Hero / CTA / Button/Start free trial / icon/arrow",
+			"depth": 4,
+			"index": 1,
+			"box": {
+				"x": 687,
+				"y": 508,
+				"width": 20,
+				"height": 20
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "FIXED",
+				"vertical": "FIXED",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": false
+		},
+		{
+			"id": "3:28",
+			"name": "Button/Book a demo",
+			"type": "FRAME",
+			"kind": "box",
+			"required": true,
+			"parentId": "3:23",
+			"path": "Landing / 1440 / Hero / CTA / Button/Book a demo",
+			"depth": 3,
+			"index": 1,
+			"box": {
+				"x": 743,
+				"y": 491,
+				"width": 150,
+				"height": 54
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "HORIZONTAL",
+				"wrap": false,
+				"gap": 8,
+				"counterGap": 8,
+				"padding": {
+					"top": 14,
+					"right": 24,
+					"bottom": 14,
+					"left": 24
+				},
+				"main": "CENTER",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [
+				{
+					"type": "solid",
+					"color": {
+						"r": 255,
+						"g": 255,
+						"b": 255,
+						"a": 1
+					}
+				}
+			],
+			"strokes": {
+				"color": {
+					"r": 227,
+					"g": 230,
+					"b": 236,
+					"a": 1
+				},
+				"paint": "solid",
+				"align": "INSIDE",
+				"weights": {
+					"top": 1,
+					"right": 1,
+					"bottom": 1,
+					"left": 1
+				},
+				"dashed": false
+			},
+			"radius": [
+				12,
+				12,
+				12,
+				12
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:29",
+			"name": "Label",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:28",
+			"path": "Landing / 1440 / Hero / CTA / Button/Book a demo / Label",
+			"depth": 4,
+			"index": 0,
+			"box": {
+				"x": 768,
+				"y": 506,
+				"width": 100,
+				"height": 24
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Book a demo",
+				"family": "Inter",
+				"weight": 600,
+				"style": "Semi Bold",
+				"italic": false,
+				"size": 16,
+				"lineHeight": 24,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 15,
+					"g": 18,
+					"b": 34,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:30",
+			"name": "Stats",
+			"type": "FRAME",
+			"kind": "layout",
+			"required": false,
+			"parentId": "3:17",
+			"path": "Landing / 1440 / Hero / Stats",
+			"depth": 2,
+			"index": 4,
+			"box": {
+				"x": 544,
+				"y": 569,
+				"width": 352,
+				"height": 88
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "HORIZONTAL",
+				"wrap": false,
+				"gap": 48,
+				"counterGap": 48,
+				"padding": {
+					"top": 24,
+					"right": 0,
+					"bottom": 0,
+					"left": 0
+				},
+				"main": "MIN",
+				"cross": "MIN",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:31",
+			"name": "Stat/median drift",
+			"type": "FRAME",
+			"kind": "layout",
+			"required": false,
+			"parentId": "3:30",
+			"path": "Landing / 1440 / Hero / Stats / Stat/median drift",
+			"depth": 3,
+			"index": 0,
+			"box": {
+				"x": 544,
+				"y": 593,
+				"width": 87,
+				"height": 64
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "VERTICAL",
+				"wrap": false,
+				"gap": 4,
+				"counterGap": 4,
+				"padding": {
+					"top": 0,
+					"right": 0,
+					"bottom": 0,
+					"left": 0
+				},
+				"main": "MIN",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:32",
+			"name": "Stat/Value",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:31",
+			"path": "Landing / 1440 / Hero / Stats / Stat/median drift / Stat/Value",
+			"depth": 4,
+			"index": 0,
+			"box": {
+				"x": 544,
+				"y": 593,
+				"width": 87,
+				"height": 40
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "0.5px",
+				"family": "Space Grotesk",
+				"weight": 500,
+				"style": "Medium",
+				"italic": false,
+				"size": 32,
+				"lineHeight": 40,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 15,
+					"g": 18,
+					"b": 34,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:33",
+			"name": "Stat/Label",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:31",
+			"path": "Landing / 1440 / Hero / Stats / Stat/median drift / Stat/Label",
+			"depth": 4,
+			"index": 1,
+			"box": {
+				"x": 546.5,
+				"y": 637,
+				"width": 82,
+				"height": 20
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "median drift",
+				"family": "Inter",
+				"weight": 400,
+				"style": "Regular",
+				"italic": false,
+				"size": 14,
+				"lineHeight": 20,
+				"lineHeightAuto": false,
+				"letterSpacing": 0.14,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 91,
+					"g": 98,
+					"b": 117,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:34",
+			"name": "Stat/faster reviews",
+			"type": "FRAME",
+			"kind": "layout",
+			"required": false,
+			"parentId": "3:30",
+			"path": "Landing / 1440 / Hero / Stats / Stat/faster reviews",
+			"depth": 3,
+			"index": 1,
+			"box": {
+				"x": 679,
+				"y": 593,
+				"width": 95,
+				"height": 64
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "VERTICAL",
+				"wrap": false,
+				"gap": 4,
+				"counterGap": 4,
+				"padding": {
+					"top": 0,
+					"right": 0,
+					"bottom": 0,
+					"left": 0
+				},
+				"main": "MIN",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:35",
+			"name": "Stat/Value",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:34",
+			"path": "Landing / 1440 / Hero / Stats / Stat/faster reviews / Stat/Value",
+			"depth": 4,
+			"index": 0,
+			"box": {
+				"x": 706.5,
+				"y": 593,
+				"width": 40,
+				"height": 40
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "3×",
+				"family": "Space Grotesk",
+				"weight": 500,
+				"style": "Medium",
+				"italic": false,
+				"size": 32,
+				"lineHeight": 40,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 15,
+					"g": 18,
+					"b": 34,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:36",
+			"name": "Stat/Label",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:34",
+			"path": "Landing / 1440 / Hero / Stats / Stat/faster reviews / Stat/Label",
+			"depth": 4,
+			"index": 1,
+			"box": {
+				"x": 679,
+				"y": 637,
+				"width": 95,
+				"height": 20
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "faster reviews",
+				"family": "Inter",
+				"weight": 400,
+				"style": "Regular",
+				"italic": false,
+				"size": 14,
+				"lineHeight": 20,
+				"lineHeightAuto": false,
+				"letterSpacing": 0.14,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 91,
+					"g": 98,
+					"b": 117,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:37",
+			"name": "Stat/teams",
+			"type": "FRAME",
+			"kind": "layout",
+			"required": false,
+			"parentId": "3:30",
+			"path": "Landing / 1440 / Hero / Stats / Stat/teams",
+			"depth": 3,
+			"index": 2,
+			"box": {
+				"x": 822,
+				"y": 593,
+				"width": 74,
+				"height": 64
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "VERTICAL",
+				"wrap": false,
+				"gap": 4,
+				"counterGap": 4,
+				"padding": {
+					"top": 0,
+					"right": 0,
+					"bottom": 0,
+					"left": 0
+				},
+				"main": "MIN",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:38",
+			"name": "Stat/Value",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:37",
+			"path": "Landing / 1440 / Hero / Stats / Stat/teams / Stat/Value",
+			"depth": 4,
+			"index": 0,
+			"box": {
+				"x": 822,
+				"y": 593,
+				"width": 74,
+				"height": 40
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "120+",
+				"family": "Space Grotesk",
+				"weight": 500,
+				"style": "Medium",
+				"italic": false,
+				"size": 32,
+				"lineHeight": 40,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 15,
+					"g": 18,
+					"b": 34,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:39",
+			"name": "Stat/Label",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:37",
+			"path": "Landing / 1440 / Hero / Stats / Stat/teams / Stat/Label",
+			"depth": 4,
+			"index": 1,
+			"box": {
+				"x": 838,
+				"y": 637,
+				"width": 42,
+				"height": 20
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "teams",
+				"family": "Inter",
+				"weight": 400,
+				"style": "Regular",
+				"italic": false,
+				"size": 14,
+				"lineHeight": 20,
+				"lineHeightAuto": false,
+				"letterSpacing": 0.14,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 91,
+					"g": 98,
+					"b": 117,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:40",
+			"name": "Features",
+			"type": "FRAME",
+			"kind": "layout",
+			"required": false,
+			"parentId": "3:2",
+			"path": "Landing / 1440 / Features",
+			"depth": 1,
+			"index": 2,
+			"box": {
+				"x": 0,
+				"y": 753,
+				"width": 1440,
+				"height": 304
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "HORIZONTAL",
+				"wrap": false,
+				"gap": 24,
+				"counterGap": 24,
+				"padding": {
+					"top": 0,
+					"right": 80,
+					"bottom": 96,
+					"left": 80
+				},
+				"main": "MIN",
+				"cross": "MIN",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "FILL",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:41",
+			"name": "Feature/Exact measurements",
+			"type": "FRAME",
+			"kind": "box",
+			"required": true,
+			"parentId": "3:40",
+			"path": "Landing / 1440 / Features / Feature/Exact measurements",
+			"depth": 2,
+			"index": 0,
+			"box": {
+				"x": 80,
+				"y": 753,
+				"width": 410.67,
+				"height": 208
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "VERTICAL",
+				"wrap": false,
+				"gap": 16,
+				"counterGap": 16,
+				"padding": {
+					"top": 28,
+					"right": 28,
+					"bottom": 28,
+					"left": 28
+				},
+				"main": "MIN",
+				"cross": "MIN",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "FILL",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 1,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [
+				{
+					"type": "solid",
+					"color": {
+						"r": 246,
+						"g": 247,
+						"b": 249,
+						"a": 1
+					}
+				}
+			],
+			"strokes": null,
+			"radius": [
+				16,
+				16,
+				16,
+				16
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:42",
+			"name": "Feature/Icon",
+			"type": "FRAME",
+			"kind": "box",
+			"required": true,
+			"parentId": "3:41",
+			"path": "Landing / 1440 / Features / Feature/Exact measurements / Feature/Icon",
+			"depth": 3,
+			"index": 0,
+			"box": {
+				"x": 108,
+				"y": 781,
+				"width": 44,
+				"height": 44
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "HORIZONTAL",
+				"wrap": false,
+				"gap": 0,
+				"counterGap": 0,
+				"padding": {
+					"top": 0,
+					"right": 0,
+					"bottom": 0,
+					"left": 0
+				},
+				"main": "CENTER",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "FIXED",
+				"vertical": "FIXED",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [
+				{
+					"type": "solid",
+					"color": {
+						"r": 255,
+						"g": 255,
+						"b": 255,
+						"a": 1
+					}
+				}
+			],
+			"strokes": null,
+			"radius": [
+				12,
+				12,
+				12,
+				12
+			],
+			"effects": [
+				{
+					"type": "drop-shadow",
+					"x": 0,
+					"y": 1,
+					"blur": 2,
+					"spread": 0,
+					"color": {
+						"r": 15,
+						"g": 18,
+						"b": 34,
+						"a": 0.08
+					}
+				}
+			],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:43",
+			"name": "icon/ruler",
+			"type": "FRAME",
+			"kind": "asset",
+			"required": true,
+			"parentId": "3:42",
+			"path": "Landing / 1440 / Features / Feature/Exact measurements / Feature/Icon / icon/ruler",
+			"depth": 4,
+			"index": 0,
+			"box": {
+				"x": 119,
+				"y": 792,
+				"width": 22,
+				"height": 22
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "FIXED",
+				"vertical": "FIXED",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": false
+		},
+		{
+			"id": "3:46",
+			"name": "Feature/Title",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:41",
+			"path": "Landing / 1440 / Features / Feature/Exact measurements / Feature/Title",
+			"depth": 3,
+			"index": 1,
+			"box": {
+				"x": 108,
+				"y": 841,
+				"width": 203,
+				"height": 28
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Exact measurements",
+				"family": "Space Grotesk",
+				"weight": 500,
+				"style": "Medium",
+				"italic": false,
+				"size": 20,
+				"lineHeight": 28,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 15,
+					"g": 18,
+					"b": 34,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:47",
+			"name": "Feature/Text",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:41",
+			"path": "Landing / 1440 / Features / Feature/Exact measurements / Feature/Text",
+			"depth": 3,
+			"index": 2,
+			"box": {
+				"x": 108,
+				"y": 885,
+				"width": 354.67,
+				"height": 48
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "FILL",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Every box, gap and font size is compared against the Figma node, with a tolerance you control.",
+				"family": "Inter",
+				"weight": 400,
+				"style": "Regular",
+				"italic": false,
+				"size": 15,
+				"lineHeight": 24,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 91,
+					"g": 98,
+					"b": 117,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 2
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:48",
+			"name": "Feature/Token aware",
+			"type": "FRAME",
+			"kind": "box",
+			"required": true,
+			"parentId": "3:40",
+			"path": "Landing / 1440 / Features / Feature/Token aware",
+			"depth": 2,
+			"index": 1,
+			"box": {
+				"x": 514.67,
+				"y": 753,
+				"width": 410.67,
+				"height": 208
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "VERTICAL",
+				"wrap": false,
+				"gap": 16,
+				"counterGap": 16,
+				"padding": {
+					"top": 28,
+					"right": 28,
+					"bottom": 28,
+					"left": 28
+				},
+				"main": "MIN",
+				"cross": "MIN",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "FILL",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 1,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [
+				{
+					"type": "solid",
+					"color": {
+						"r": 246,
+						"g": 247,
+						"b": 249,
+						"a": 1
+					}
+				}
+			],
+			"strokes": null,
+			"radius": [
+				16,
+				16,
+				16,
+				16
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:49",
+			"name": "Feature/Icon",
+			"type": "FRAME",
+			"kind": "box",
+			"required": true,
+			"parentId": "3:48",
+			"path": "Landing / 1440 / Features / Feature/Token aware / Feature/Icon",
+			"depth": 3,
+			"index": 0,
+			"box": {
+				"x": 542.67,
+				"y": 781,
+				"width": 44,
+				"height": 44
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "HORIZONTAL",
+				"wrap": false,
+				"gap": 0,
+				"counterGap": 0,
+				"padding": {
+					"top": 0,
+					"right": 0,
+					"bottom": 0,
+					"left": 0
+				},
+				"main": "CENTER",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "FIXED",
+				"vertical": "FIXED",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [
+				{
+					"type": "solid",
+					"color": {
+						"r": 255,
+						"g": 255,
+						"b": 255,
+						"a": 1
+					}
+				}
+			],
+			"strokes": null,
+			"radius": [
+				12,
+				12,
+				12,
+				12
+			],
+			"effects": [
+				{
+					"type": "drop-shadow",
+					"x": 0,
+					"y": 1,
+					"blur": 2,
+					"spread": 0,
+					"color": {
+						"r": 15,
+						"g": 18,
+						"b": 34,
+						"a": 0.08
+					}
+				}
+			],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:50",
+			"name": "icon/layers",
+			"type": "FRAME",
+			"kind": "asset",
+			"required": true,
+			"parentId": "3:49",
+			"path": "Landing / 1440 / Features / Feature/Token aware / Feature/Icon / icon/layers",
+			"depth": 4,
+			"index": 0,
+			"box": {
+				"x": 553.67,
+				"y": 792,
+				"width": 22,
+				"height": 22
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "FIXED",
+				"vertical": "FIXED",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": false
+		},
+		{
+			"id": "3:53",
+			"name": "Feature/Title",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:48",
+			"path": "Landing / 1440 / Features / Feature/Token aware / Feature/Title",
+			"depth": 3,
+			"index": 1,
+			"box": {
+				"x": 542.67,
+				"y": 841,
+				"width": 120,
+				"height": 28
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Token aware",
+				"family": "Space Grotesk",
+				"weight": 500,
+				"style": "Medium",
+				"italic": false,
+				"size": 20,
+				"lineHeight": 28,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 15,
+					"g": 18,
+					"b": 34,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:54",
+			"name": "Feature/Text",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:48",
+			"path": "Landing / 1440 / Features / Feature/Token aware / Feature/Text",
+			"depth": 3,
+			"index": 2,
+			"box": {
+				"x": 542.67,
+				"y": 885,
+				"width": 354.67,
+				"height": 48
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "FILL",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Values that match a design token are flagged when the code hardcodes them instead.",
+				"family": "Inter",
+				"weight": 400,
+				"style": "Regular",
+				"italic": false,
+				"size": 15,
+				"lineHeight": 24,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 91,
+					"g": 98,
+					"b": 117,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 2
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:55",
+			"name": "Feature/Fast feedback",
+			"type": "FRAME",
+			"kind": "box",
+			"required": true,
+			"parentId": "3:40",
+			"path": "Landing / 1440 / Features / Feature/Fast feedback",
+			"depth": 2,
+			"index": 2,
+			"box": {
+				"x": 949.33,
+				"y": 753,
+				"width": 410.67,
+				"height": 208
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "VERTICAL",
+				"wrap": false,
+				"gap": 16,
+				"counterGap": 16,
+				"padding": {
+					"top": 28,
+					"right": 28,
+					"bottom": 28,
+					"left": 28
+				},
+				"main": "MIN",
+				"cross": "MIN",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "FILL",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 1,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [
+				{
+					"type": "solid",
+					"color": {
+						"r": 246,
+						"g": 247,
+						"b": 249,
+						"a": 1
+					}
+				}
+			],
+			"strokes": null,
+			"radius": [
+				16,
+				16,
+				16,
+				16
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:56",
+			"name": "Feature/Icon",
+			"type": "FRAME",
+			"kind": "box",
+			"required": true,
+			"parentId": "3:55",
+			"path": "Landing / 1440 / Features / Feature/Fast feedback / Feature/Icon",
+			"depth": 3,
+			"index": 0,
+			"box": {
+				"x": 977.33,
+				"y": 781,
+				"width": 44,
+				"height": 44
+			},
+			"opacity": 1,
+			"layout": {
+				"mode": "HORIZONTAL",
+				"wrap": false,
+				"gap": 0,
+				"counterGap": 0,
+				"padding": {
+					"top": 0,
+					"right": 0,
+					"bottom": 0,
+					"left": 0
+				},
+				"main": "CENTER",
+				"cross": "CENTER",
+				"grid": null
+			},
+			"sizing": {
+				"horizontal": "FIXED",
+				"vertical": "FIXED",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [
+				{
+					"type": "solid",
+					"color": {
+						"r": 255,
+						"g": 255,
+						"b": 255,
+						"a": 1
+					}
+				}
+			],
+			"strokes": null,
+			"radius": [
+				12,
+				12,
+				12,
+				12
+			],
+			"effects": [
+				{
+					"type": "drop-shadow",
+					"x": 0,
+					"y": 1,
+					"blur": 2,
+					"spread": 0,
+					"color": {
+						"r": 15,
+						"g": 18,
+						"b": 34,
+						"a": 0.08
+					}
+				}
+			],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:57",
+			"name": "icon/bolt",
+			"type": "FRAME",
+			"kind": "asset",
+			"required": true,
+			"parentId": "3:56",
+			"path": "Landing / 1440 / Features / Feature/Fast feedback / Feature/Icon / icon/bolt",
+			"depth": 4,
+			"index": 0,
+			"box": {
+				"x": 988.33,
+				"y": 792,
+				"width": 22,
+				"height": 22
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "FIXED",
+				"vertical": "FIXED",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": null,
+			"clips": true,
+			"styleNames": [],
+			"variables": false
+		},
+		{
+			"id": "3:59",
+			"name": "Feature/Title",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:55",
+			"path": "Landing / 1440 / Features / Feature/Fast feedback / Feature/Title",
+			"depth": 3,
+			"index": 1,
+			"box": {
+				"x": 977.33,
+				"y": 841,
+				"width": 139,
+				"height": 28
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "HUG",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Fast feedback",
+				"family": "Space Grotesk",
+				"weight": 500,
+				"style": "Medium",
+				"italic": false,
+				"size": 20,
+				"lineHeight": 28,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "WIDTH_AND_HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 15,
+					"g": 18,
+					"b": 34,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 1
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		},
+		{
+			"id": "3:60",
+			"name": "Feature/Text",
+			"type": "TEXT",
+			"kind": "text",
+			"required": true,
+			"parentId": "3:55",
+			"path": "Landing / 1440 / Features / Feature/Fast feedback / Feature/Text",
+			"depth": 3,
+			"index": 2,
+			"box": {
+				"x": 977.33,
+				"y": 885,
+				"width": 354.67,
+				"height": 48
+			},
+			"opacity": 1,
+			"layout": null,
+			"sizing": {
+				"horizontal": "FILL",
+				"vertical": "HUG",
+				"absolute": false,
+				"grow": 0,
+				"minWidth": null,
+				"maxWidth": null,
+				"minHeight": null,
+				"maxHeight": null,
+				"grid": null
+			},
+			"fills": [],
+			"strokes": null,
+			"radius": [
+				0,
+				0,
+				0,
+				0
+			],
+			"effects": [],
+			"text": {
+				"characters": "Checks run on save and report the top issues with the exact property to change.",
+				"family": "Inter",
+				"weight": 400,
+				"style": "Regular",
+				"italic": false,
+				"size": 15,
+				"lineHeight": 24,
+				"lineHeightAuto": false,
+				"letterSpacing": 0,
+				"align": "LEFT",
+				"verticalAlign": "TOP",
+				"autoResize": "HEIGHT",
+				"textCase": "ORIGINAL",
+				"decoration": "NONE",
+				"color": {
+					"r": 91,
+					"g": 98,
+					"b": 117,
+					"a": 1
+				},
+				"mixed": false,
+				"lines": 2
+			},
+			"clips": false,
+			"styleNames": [],
+			"variables": true
+		}
+	]
+}

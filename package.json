@@ -1,0 +1,54 @@
+{
+	"name": "pixel-perfect-kit",
+	"version": "0.4.0",
+	"description": "Agent skill and CLI that check a page against a Figma frame by measuring it: Figma spec, DOM measurements, pixel diff, fix list.",
+	"type": "module",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/BuhayovA/pixel-perfect.git"
+	},
+	"homepage": "https://github.com/BuhayovA/pixel-perfect#readme",
+	"keywords": [
+		"figma",
+		"design-to-code",
+		"pixel-perfect",
+		"agent-skill",
+		"claude-code",
+		"kiro",
+		"playwright",
+		"visual-testing"
+	],
+	"bin": {
+		"pixel-perfect": "skills/pixel-perfect/cli/bin/pp.mjs"
+	},
+	"files": [
+		"skills",
+		".claude-plugin",
+		"hooks",
+		"CHANGELOG.md",
+		"!skills/pixel-perfect/cli/node_modules"
+	],
+	"engines": {
+		"node": ">=20"
+	},
+	"scripts": {
+		"pixel-perfect": "node skills/pixel-perfect/cli/bin/pp.mjs",
+		"test": "node --test test/*.test.mjs",
+		"sandbox": "npm --prefix sandbox run dev",
+		"calibrate": "cd sandbox && node ../evals/run-mutations.mjs",
+		"calibrate:mapped": "cd sandbox && node ../evals/run-mutations.mjs --mapped",
+		"calibrate:map": "cd sandbox && node ../evals/run-map-accuracy.mjs",
+		"calibrate:loop": "cd sandbox && node ../evals/run-loop.mjs"
+	},
+	"dependencies": {
+		"pixelmatch": "8.0.0",
+		"pngjs": "7.0.0"
+	},
+	"peerDependencies": {
+		"playwright": ">=1.50 <2"
+	},
+	"devDependencies": {
+		"playwright": "1.64.1"
+	}
+}

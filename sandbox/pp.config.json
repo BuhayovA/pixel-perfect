@@ -1,0 +1,16 @@
+{
+	"baseUrl": "http://localhost:3100",
+	"outDir": ".pixel-perfect",
+	"assetsDir": "public/figma",
+	"tokens": {
+		"css": [
+			"app/globals.css"
+		]
+	},
+	"frames": {
+		"landing": {
+			"figma": "https://www.figma.com/design/EXAMPLEFILEKEY/pixel-perfect-test-bed?node-id=3-2",
+			"route": "/golden/landing"
+		}
+	}
+}
